@@ -1,0 +1,23 @@
+# Framework web
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-Migrate==4.0.5
+Flask-JWT-Extended==4.5.3
+Flask-CORS==4.0.0
+
+# Base de données
+SQLAlchemy==2.0.23
+
+# Sécurité
+Werkzeug==2.3.7
+bcrypt==4.0.1
+
+# Utilitaires
+python-dotenv==1.0.0
+
+# Développement
+pytest==7.4.3
+pytest-flask==1.2.0
+
+# Déploiement
+gunicorn==21.2.0
